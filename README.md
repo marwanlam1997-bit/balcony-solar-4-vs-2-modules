@@ -1,5 +1,7 @@
 # Balcony solar with 4 modules instead of 2: yield, self-consumption and battery in 20 European cities (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24629481.svg)](https://doi.org/10.5281/zenodo.24629481)
+
 What does a plug-in ("balcony") solar system earn with **four modules (2,000 Wp) instead of two (900 Wp)** on
 an 800 W inverter? Hour-by-hour simulation for **20 cities** in Germany, Austria and France, **4 mountings**, with and
 without a battery. Same calculation as the free [EarlyDex balcony solar check](https://earlydex.com/de/) (map, address
@@ -57,6 +59,6 @@ Study pages: [Deutsch](https://earlydex.com/de/balkonkraftwerk-4-module-studie/)
 
 CC BY 4.0. Please cite:
 
-> EarlyDex (2026), *Balcony solar with 4 modules instead of 2: yield, self-consumption and battery in 20 European cities (2026)*. https://earlydex.com/de/balkonkraftwerk-4-module-studie/
+> EarlyDex (2026), *Balcony solar with 4 modules instead of 2: yield, self-consumption and battery in 20 European cities (2026)*, https://doi.org/10.5281/zenodo.24629481. https://earlydex.com/de/balkonkraftwerk-4-module-studie/
 
 Sources: PVGIS © European Union (JRC); Eurostat (nrg_pc_204). EarlyDex is not affiliated with the European Commission.
