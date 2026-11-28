@@ -1,0 +1,37 @@
+{
+  "title": "Balcony solar with 4 modules instead of 2: yield, self-consumption and battery in 20 European cities (2026)",
+  "description": "Hour-by-hour simulation of plug-in (balcony) solar systems with 4 modules (2,000 Wp) instead of 2 (900 Wp) on an 800 W inverter, for 20 cities in Germany, Austria and France and 4 mountings (south 30°, south vertical, west vertical, east/west 15°), with and without a 1.7 kWh battery: yearly output, output lost above 800 W, self-consumption with the same household for every mounting, savings and payback. Based on PVGIS 5.3 (European Commission JRC) and Eurostat electricity prices. By EarlyDex (https://earlydex.com/).",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "EarlyDex"
+    }
+  ],
+  "keywords": [
+    "balcony solar",
+    "plug-in solar",
+    "Balkonkraftwerk",
+    "photovoltaics",
+    "PVGIS",
+    "self-consumption",
+    "battery storage",
+    "800 W",
+    "Germany",
+    "France",
+    "Austria"
+  ],
+  "version": "2026-11-28",
+  "related_identifiers": [
+    {
+      "identifier": "https://earlydex.com/de/balkonkraftwerk-4-module-studie/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://earlydex.com/fr/kit-solaire-4-panneaux-etude/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    }
+  ]
+}

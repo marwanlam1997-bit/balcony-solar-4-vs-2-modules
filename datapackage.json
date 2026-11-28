@@ -1,0 +1,29 @@
+{
+  "name": "balcony-solar-4-vs-2-modules",
+  "title": "Balcony solar with 4 modules instead of 2: yield, self-consumption and battery in 20 European cities (2026)",
+  "homepage": "https://earlydex.com/de/balkonkraftwerk-4-module-studie/",
+  "version": "2026-11-28",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "PVGIS 5.3 (European Commission JRC)",
+      "path": "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis_en"
+    },
+    {
+      "title": "Eurostat nrg_pc_204",
+      "path": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table"
+    }
+  ],
+  "resources": [
+    {
+      "name": "balcony_solar_4_vs_2_modules",
+      "path": "data/balcony_solar_4_vs_2_modules.csv",
+      "format": "csv"
+    }
+  ]
+}

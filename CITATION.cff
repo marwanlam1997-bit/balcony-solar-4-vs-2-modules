@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below (CC BY 4.0)."
+type: dataset
+title: "Balcony solar with 4 modules instead of 2: yield, self-consumption and battery in 20 European cities (2026)"
+authors:
+  - name: EarlyDex
+    website: "https://earlydex.com/"
+version: "2026-11-28"
+date-released: "2026-11-28"
+license: CC-BY-4.0
+url: "https://earlydex.com/de/balkonkraftwerk-4-module-studie/"
+repository-code: "https://github.com/marwanlam1997-bit/balcony-solar-4-vs-2-modules"
+keywords:
+  - balcony solar
+  - plug-in solar
+  - Balkonkraftwerk
+  - photovoltaics
+  - PVGIS
+  - self-consumption
+  - battery storage
+  - 800 W
+  - Germany
+  - France
+  - Austria
